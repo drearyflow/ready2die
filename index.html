@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fashion — интернет-магазин уникальной одежды. Новые коллекции, скидки, приложение.">
+  <title>Fashion — Let's explore unique clothes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+
+      <a class="logo" href="#" aria-label="Fashion — на главную">▼ FASHION</a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-controls="main-nav">
+        
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#arrivals">New Arrivals</a>
+        <a href="#favourite">Favourite</a>
+        <a href="#app">Download</a>
+        <a class="btn btn--small" href="#join" data-signup>Sign Up</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+
+        <div class="hero__text">
+          <h1 class="hero__title" id="hero-title">
+            <span class="mark mark--white">LET'S</span><br>
+            EXPLORE<br>
+            <span class="mark mark--yellow">UNIQUE</span><br>
+            CLOTHES.
+          </h1>
+          <p>Live for Influential and Innovative fashion!</p>
+          <a class="btn" href="#arrivals">Shop Now</a>
+        </div>
+
+        <img class="hero__img"
+             src="images/one.png"
+             alt="Девушка в розовой пушистой куртке"
+             width="800" height="640">
+
+      </div>
+    </section>
+
+    <section class="brands" aria-label="Бренды-партнёры">
+      <div class="container brands__list">
+        <span>H&M</span>  
+        <span>OBEY</span>
+        <span>shopify</span>
+        <span>LACOSTE</span>
+        <span>Levi's</span>
+        <span>amazon</span>
+      </div>
+    </section>
+
+    <section class="section" id="arrivals" aria-labelledby="arrivals-title">
+      <div class="container">
+
+        <h2 class="title" id="arrivals-title">
+          <span class="underline">NEW ARRIVALS</span>
+        </h2>
+        <div class="grid grid--3">
+
+
+          <article class="card" data-toast="Раздел скоро откроется">
+            <img src="images/three.png"
+                 alt="Худи и свитшоты"
+                 width="600" height="800">
+            <h3>Hoodies ; Sweatshirt</h3>
+            <p>Explore Now!</p>
+          </article>
+
+          <article class="card" data-toast="Раздел скоро откроется">
+            <img src="images/fourth.png"
+                 alt="Пальто и парки"
+                 width="600" height="800">
+            <h3>Coats Parkas</h3>
+            <p>Explore Now!</p>
+          </article>
+
+          <article class="card" data-toast="Раздел скоро откроется">
+            <img src="images/two.png"
+                 alt="Футболки"
+                 width="600" height="800">
+            <h3>Tees  T-Shirt</h3>
+            <p>Explore Now!</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="sale" aria-labelledby="sale-title">
+      <div class="container sale__inner">
+
+        <img class="sale__img"
+             src="images/five.png"
+             alt="Девушка в жёлтом топе"
+             width="600" height="720">
+
+        <div class="sale__text">
+          <h2 class="sale__title" id="sale-title">
+            <span class="mark mark--white">PAYDAY</span><br>
+            SALE NOW
+          </h2>
+          <p>Spend minimal $100 get 30% off voucher code for your next purchase</p>
+          <p>
+            <b>1 June - 10 June 2021</b><br>
+            *Terms  Conditions apply
+          </p>
+
+          <a class="btn"
+             href="#arrivals"
+             data-toast="Промокод PAYDAY30 скопирован!"
+             data-copy="PAYDAY30">
+            Shop Now
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="favourite" aria-labelledby="favourite-title">
+      <div class="container">
+
+        <h2 class="title" id="favourite-title">
+          Young's <span class="underline">Favourite</span>
+        </h2>
+
+        <div class="grid grid--2">
+
+          <article class="card" data-toast="Раздел скоро откроется">
+            <img src="images/six.png"
+                 alt="Две девушки в очках"
+                 width="800" height="440">
+            <h3>Trending on Instagram</h3>
+            <p>Explore Now!</p>
+          </article>
+
+          <article class="card" data-toast="Раздел скоро откроется">
+            <img src="images/seven.png"
+                 alt="Девушка на розовом фоне"
+                 width="800" height="440">
+            <h3>All Under $40</h3>
+            <p>Explore Now!</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section app" id="app" aria-labelledby="app-title">
+      <div class="container app__inner">
+
+        <div class="app__text">
+          <h2 id="app-title">DOWNLOAD APP <br>GET THE VOUCHER!</h2>
+          <p>Get 30% off for first transaction using Rondovision mobile app for now.</p>
+
+          <a class="btn" href="#" data-toast="Ссылка на App Store откроется здесь">
+            App Store
+          </a>
+          <a class="btn" href="#" data-toast="Ссылка на Google Play откроется здесь">
+            Google Play
+          </a>
+        </div>
+            <div class="app">
+        <img class="app__img"
+             src="images/eight.png"
+             alt="Экран мобильного приложения Fashion"
+             width="600" height="400">
+
+      </div>
+    </section>
+
+    <section class="join" id="join" aria-labelledby="join-title">
+      <div class="container">
+
+        <h2 id="join-title">
+          JOIN SHOPPING COMMUNITY TO<br>GET MONTHLY PROMO
+        </h2>
+        <p>Type your email down below and be young wild generation</p>
+
+        <form class="join__form" action="#" method="post">
+
+          <label for="join-email" class="visually-hidden">Email</label>
+          <input
+            id="join-email"
+            type="email"
+            name="email"
+            placeholder="Add your email here"
+            autocomplete="email"
+            required>
+
+          <button class="btn" type="submit">SEND</button>
+        </form>
+
+        <p class="join__msg" id="joinMsg" aria-live="polite"></p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div>
+        <a class="logo logo--light" href="#" aria-label="Fashion — наверх">▼ FASHION</a>
+        <p>Complete your style with afford- able price offers.</p>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Support</a>
+        <a href="#">Careers</a>
+      </div>
+
+      <div>
+        <h4>Quick Link</h4>
+        <a href="#">Share Location</a>
+        <a href="#">Orders Tracking</a>
+        <a href="#">Size Guide</a>
+        <a href="#">FAQs</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Terms Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
